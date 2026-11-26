@@ -24,3 +24,10 @@
 | [FreeBasicNanoMsg](https://github.com/jiowcl/FreeBasicNanoMsg) | Nanomsg/NNG Wrapper for FreeBasic Programming Language |
 | [ThinBasicZMQ](https://github.com/jiowcl/ThinBasicZMQ) | ZMQ Wrapper for ThinBasic Programming Language |
 | [ThinBasicNanoMsg](https://github.com/jiowcl/ThinBasicNanoMsg) | Nanomsg/NNG Wrapper for ThinBasic Programming Language |
+
+## MQL Projects  
+
+| Project | Description |
+| --- | --- |
+| [MQL-CopyTrade](https://github.com/jiowcl/MQL-CopyTrade) | MT4/MT5 Client Copy Trade Application (Based on ZMQ) |
+| [MQL-Quotes](https://github.com/jiowcl/MQL-Quotes) | MT4/MT5 Client Quotes Export Application (Based on ZMQ) |
