@@ -32,7 +32,7 @@
 
 ## Game Projects  
 
-| Project | Description |
-| --- | --- |
-| [TinyGomoku](https://github.com/jiowcl/TinyGomoku) | A Tiny Gomoku Game that allows LAN Multiplayer |
-| [TinyTetris](https://github.com/jiowcl/TinyTetris) | A Classic Tetris Puzzle Game |
+| Project | Platform | Description |
+| --- | --- | --- |
+| [TinyGomoku](https://github.com/jiowcl/TinyGomoku) | Windows / Linux | A Tiny Gomoku Game that allows LAN Multiplayer |
+| [TinyTetris](https://github.com/jiowcl/TinyTetris) | Windows / Linux | A Classic Tetris Puzzle Game |
