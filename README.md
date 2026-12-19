@@ -4,13 +4,13 @@
 
 ## Projects  
 
-| Project | Description |
-| --- | --- |
-| [Vyrn](https://github.com/jiowcl/Vyrn) | Vyrn — A Concise, Modern Lua-inspired Programming Language for fast Embedded Scripting, with optional native packaging (Standalone EXE or Compile-to-C) |
-| [Zeron](https://github.com/jiowcl/Zeron) | Zeron — Fast, lightweight, and cloud-free Windows remote automation via NetMQ & JSON-RPC |
-| [CometTextel](https://github.com/jiowcl/CometTextel) | CometTextel — A Modern C++ Library for GSM SMS over Serial |
-| [ThinBasic.NET](https://github.com/jiowcl/ThinBasic.NET) | .Net Wrapper for ThinBasic Programming Language |
-| [OxygenBasic.NET](https://github.com/jiowcl/OxygenBasic.NET) | .Net Wrapper for OxygenBasic Programming Language |
+| Project | Platform | Description |
+| --- | --- | --- |
+| [Vyrn](https://github.com/jiowcl/Vyrn) | Windows, Linux |  Vyrn — A Concise, Modern Lua-inspired Programming Language for fast Embedded Scripting, with optional native packaging (Standalone EXE or Compile-to-C) |
+| [Zeron](https://github.com/jiowcl/Zeron) | Windows, Linux (Future) | Zeron — Fast, lightweight, and cloud-free Windows remote automation via NetMQ & JSON-RPC |
+| [CometTextel](https://github.com/jiowcl/CometTextel) | Windows, Linux | CometTextel — A Modern C++ Library for GSM SMS over Serial |
+| [ThinBasic.NET](https://github.com/jiowcl/ThinBasic.NET) | Windows | .Net Wrapper for ThinBasic Programming Language |
+| [OxygenBasic.NET](https://github.com/jiowcl/OxygenBasic.NET) | Windows | .Net Wrapper for OxygenBasic Programming Language |
 
 ## ZMQ/NanoMsg/NNG Projects  
 
