@@ -14,25 +14,25 @@
 
 ## ZMQ/NanoMsg/NNG Projects  
 
-| Project | Description |
-| --- | --- |
-| [PureBasicZMQ](https://github.com/jiowcl/PureBasicZMQ) | ZMQ Wrapper for PureBasic Programming Language |
-| [PureBasicNanoMsg](https://github.com/jiowcl/PureBasicNanoMsg) | Nanomsg/NNG Wrapper for PureBasic Programming Language |
-| [FreeBasicZMQ](https://github.com/jiowcl/FreeBasicZMQ) | ZMQ Wrapper for FreeBasic Programming Language |
-| [FreeBasicNanoMsg](https://github.com/jiowcl/FreeBasicNanoMsg) | Nanomsg/NNG Wrapper for FreeBasic Programming Language |
-| [ThinBasicZMQ](https://github.com/jiowcl/ThinBasicZMQ) | ZMQ Wrapper for ThinBasic Programming Language |
-| [ThinBasicNanoMsg](https://github.com/jiowcl/ThinBasicNanoMsg) | Nanomsg/NNG Wrapper for ThinBasic Programming Language |
+| Project | Platform | Description |
+| --- | --- | --- |
+| [PureBasicZMQ](https://github.com/jiowcl/PureBasicZMQ) | Windows, Linux | ZMQ Wrapper for PureBasic Programming Language |
+| [PureBasicNanoMsg](https://github.com/jiowcl/PureBasicNanoMsg) | Windows, Linux | Nanomsg/NNG Wrapper for PureBasic Programming Language |
+| [FreeBasicZMQ](https://github.com/jiowcl/FreeBasicZMQ) | Windows, Linux | ZMQ Wrapper for FreeBasic Programming Language |
+| [FreeBasicNanoMsg](https://github.com/jiowcl/FreeBasicNanoMsg) | Windows, Linux | Nanomsg/NNG Wrapper for FreeBasic Programming Language |
+| [ThinBasicZMQ](https://github.com/jiowcl/ThinBasicZMQ) | Windows, Linux | ZMQ Wrapper for ThinBasic Programming Language |
+| [ThinBasicNanoMsg](https://github.com/jiowcl/ThinBasicNanoMsg) | Windows, Linux | Nanomsg/NNG Wrapper for ThinBasic Programming Language |
 
 ## MQL Projects  
 
-| Project | Description |
-| --- | --- |
-| [MQL-CopyTrade](https://github.com/jiowcl/MQL-CopyTrade) | MT4/MT5 Client Copy Trade Application (Based on ZMQ) |
-| [MQL-Quotes](https://github.com/jiowcl/MQL-Quotes) | MT4/MT5 Client Quotes Export Application (Based on ZMQ) |
+| Project | Platform | Description |
+| --- | --- | --- |
+| [MQL-CopyTrade](https://github.com/jiowcl/MQL-CopyTrade) | Windows | MT4/MT5 Client Copy Trade Application (Based on ZMQ) |
+| [MQL-Quotes](https://github.com/jiowcl/MQL-Quotes) | Windows | MT4/MT5 Client Quotes Export Application (Based on ZMQ) |
 
 ## Game Projects  
 
 | Project | Platform | Description |
 | --- | --- | --- |
-| [TinyGomoku](https://github.com/jiowcl/TinyGomoku) | Windows / Linux | A Tiny Gomoku Game that allows LAN Multiplayer |
-| [TinyTetris](https://github.com/jiowcl/TinyTetris) | Windows / Linux | A Classic Tetris Puzzle Game |
+| [TinyGomoku](https://github.com/jiowcl/TinyGomoku) | Windows, Linux | A Tiny Gomoku Game that allows LAN Multiplayer |
+| [TinyTetris](https://github.com/jiowcl/TinyTetris) | Windows, Linux | A Classic Tetris Puzzle Game |
