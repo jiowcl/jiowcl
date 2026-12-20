@@ -20,8 +20,8 @@
 | [PureBasicNanoMsg](https://github.com/jiowcl/PureBasicNanoMsg) | Windows, Linux | Nanomsg/NNG Wrapper for PureBasic Programming Language |
 | [FreeBasicZMQ](https://github.com/jiowcl/FreeBasicZMQ) | Windows, Linux | ZMQ Wrapper for FreeBasic Programming Language |
 | [FreeBasicNanoMsg](https://github.com/jiowcl/FreeBasicNanoMsg) | Windows, Linux | Nanomsg/NNG Wrapper for FreeBasic Programming Language |
-| [ThinBasicZMQ](https://github.com/jiowcl/ThinBasicZMQ) | Windows, Linux | ZMQ Wrapper for ThinBasic Programming Language |
-| [ThinBasicNanoMsg](https://github.com/jiowcl/ThinBasicNanoMsg) | Windows, Linux | Nanomsg/NNG Wrapper for ThinBasic Programming Language |
+| [ThinBasicZMQ](https://github.com/jiowcl/ThinBasicZMQ) | Windows | ZMQ Wrapper for ThinBasic Programming Language |
+| [ThinBasicNanoMsg](https://github.com/jiowcl/ThinBasicNanoMsg) | Windows | Nanomsg/NNG Wrapper for ThinBasic Programming Language |
 
 ## MQL Projects  
 
